@@ -1,0 +1,44 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    border: solid red 1px;
+    padding: 1%;
+    height: 100%;
+}
+div{
+    border: solid red 1px;
+    gap: 2%;
+}
+.outermost{
+    display: flex;
+    padding: 2%;
+    height: 400px;
+
+}
+.img,.text{
+    width: 50%;
+}
+.text{
+    padding: 1%;
+}
+.thehero, .theperson{
+    height: 50%;
+    overflow: auto;
+}
+li{
+    list-style-position: inside;
+}
+img{
+    height: 100%;
+    display: block;
+    margin: auto;
+}
+p{
+    font-family: sans-serif;
+    margin: 0.5% 0 0.5% 0;
+}
+h1, h2{
+    font-family: arial;
+}
